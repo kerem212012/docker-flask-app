@@ -1,0 +1,3 @@
+REPOSITORY                              TAG       IMAGE ID       CREATED          SIZE
+chipsinka/my-flask-app                  v1        c7d2f9e75381   32 minutes ago   222MB
+my-flask-app                            latest    c7d2f9e75381   32 minutes ago   222MB
